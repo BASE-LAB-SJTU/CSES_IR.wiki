@@ -4,12 +4,12 @@ The reproduced code of 4 IR-based methods is in [main](https://github.com/BASE-L
 The evaluation code is in [evaluation](https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/main/java/CS/evaluation)
 
 # test
-The test code is in [test] (https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS)
+The test code is in [test](https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS)
 
 ## index
-The index code is in [index] (https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS/Index)
+The index code is in [index](https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS/Index)
 
 The code snippet index for all 4 methods is in [code snippet index](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/java/CS/Index/baseIndex.java)
 
 ## search
-The search code is in [search] (https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS/Search)
+The search code is in [search](https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/test/java/CS/Search)
