@@ -1,0 +1,50 @@
+
+Cosbench = Codebase + QAset + Metrics
+
+# Codebase
+We provided two versions of our Codebase.
+
+## origin version
+The Codebase could be downloaded from [google drive](https://drive.google.com/file/d/1ADAP8-04o_EA-HOvQPwucudtufexLan5/view?usp=sharing)
+
+This .tar.gz package contains 4,199,769 java snippets which are not processed.
+It is in TXT format, one code snippet per line.
+
+## processed version
+The Codebase could be downloaded from [google drive](https://drive.google.com/file/d/1I5gimDYK7WaiGbSGnBO9jwT3txR1dHlY/view?usp=sharing)
+
+This .tar.gz package contains 4,199,769 java snippets which are processed.
+It is in Json format. Each code snippet corresponds to：
+
+```javascript
+{
+  "methname":"",
+  "methbody":"",
+  "apiseq"  :"",
+  "tokens"  :"",
+  "id"      :""
+}
+```
+
+where "methname" is the function name, "methbody" is the function body, "apiseq" is the API sequence, "token" is the token extracted from function, "id" is the UUID.
+
+# QAset
+The QAset could be downloaded from [google drive](https://drive.google.com/file/d/1gcVVoHnH0bYMzUf4HDJ9Rl3KeRcaffMy/view?usp=sharing)
+
+This Json file contains 52 queries and corresponding answers.
+Each QA item corresponds to：
+
+```javascript
+{
+  "id"        :"",
+  "query"     :"",
+  "answerList":[]
+}
+```
+
+where "id" is the query ID, "query" is the query content, "answerList" is a array which contains the id of snippet answer.
+
+# Metrics
+CosBench takes four metrics: Precision@k, MAP@k, MRR@k, and Frank.
+
+The evaluation code could be found at this [code link](https://github.com/BASE-LAB-SJTU/CSES_IR/tree/master/src/main/java/CS/evaluation).
