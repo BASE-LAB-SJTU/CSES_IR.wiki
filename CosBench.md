@@ -16,17 +16,20 @@ The Codebase could be downloaded from [google drive](https://drive.google.com/fi
 This .tar.gz package contains 4,199,769 java snippets which are processed.
 It is in Json format. Each code snippet corresponds to：
 
-```javascript
-{
-  "methname":"",
-  "methbody":"",
-  "apiseq"  :"",
-  "tokens"  :"",
-  "id"      :""
-}
+```
+[   
+    {
+        "methbody" : "xxx",
+        "apiseq" : "xxx",
+        "tokens" : "xxx",
+        "methname" : "xxx",
+        "id" : "xxx"
+    },
+    ...
+]
 ```
 
-where "methname" is the function name, "methbody" is the function body, "apiseq" is the API sequence, "token" is the token extracted from function, "id" is the UUID.
+where `methbody` represents the field that stores the body of source code snippet (using 'method' as minimum storage unit), `apiseq` contains the API sequence that appear in the code, `methname` refers to the method name of the source code, `id` indicates the globally unique id(UUID) for each code snippet.
 
 # QAset
 The QAset could be downloaded from [google drive](https://drive.google.com/file/d/1gcVVoHnH0bYMzUf4HDJ9Rl3KeRcaffMy/view?usp=sharing)
