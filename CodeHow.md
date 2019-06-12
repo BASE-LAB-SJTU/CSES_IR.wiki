@@ -24,22 +24,22 @@ Relevant codes consist of :
 * Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
 * Set the path of the codebase of CosBench to `Config.Util/codebaseOrigin`.
 * Download library doc dataset. We use API information obtained from the [Java 8’s document](https://docs.oracle.com/javase/8/docs/api/). [This](https://drive.google.com/file/d/18FrNWhRlz3vZMNFyJseK4qBD2AGEm9zt/view?usp=sharing) is the processed dataset we used. And if you want to use another library, you should convert the doc data into Json format like:
-```
-[   
-    {
-        "func" : [
-                     {
-                         "funcName": "xxx",
-		         "funcDes":"xxx"
-                     },
-                     ...
-                 ],
-        "name" : "xxx"
-    },
-    ...
-]
-```
-where "name" is the package name, "func" is a array of function in this package, "funcName" is the name of function, and "funcDes" is the description of function. More information of them could be seen at [origin paper](http://cse.sjtu.edu.cn/~zhao/pub/pdf/ase2015b.pdf).
+    ```
+    [   
+        {
+            "func" : [
+                         {
+                             "funcName": "xxx",
+                             "funcDes":"xxx"
+                         },
+                         ...
+                     ],
+            "name" : "xxx"
+        },
+        ...
+    ]
+    ```
+    where "name" is the package name, "func" is a array of function in this package, "funcName" is the name of function, and "funcDes" is the description of function. More information of them could be seen at [origin paper](http://cse.sjtu.edu.cn/~zhao/pub/pdf/ase2015b.pdf).
 * Set the path of the API document to `Config.Util/APIOrigin`.
 
 
