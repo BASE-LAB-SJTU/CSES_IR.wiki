@@ -25,19 +25,19 @@ Relevant codes consist of :
 * Download [QA posts from Stackoverflow](https://archive.org/download/stackexchange/stackoverflow.com-Posts.7z).
 and keep only java tag posts. Then convert the data into Json format:
 
-```
-[   
-    {
-        "id" : "xxx",
-        "q" : "xxx",
-        "a" : "xxx",
-        "qScore" : "xxx",
-        "aScore" : "xxx"
-    },
-    ...
-]
-```
-where "q" is the content of question, "a" is the content of answer, "qScore" is the score of question, "aScore" is the score of answer. More information of them could be seen at [origin paper](https://arxiv.org/ftp/arxiv/papers/1703/1703.01443.pdf).
+    ```
+    [   
+        {
+            "id" : "xxx",
+            "q" : "xxx",
+            "a" : "xxx",
+            "qScore" : "xxx",
+            "aScore" : "xxx"
+        },
+        ...
+    ]
+    ```
+    where "q" is the content of question, "a" is the content of answer, "qScore" is the score of question, "aScore" is the score of answer. More information of them could be seen at [origin paper](https://arxiv.org/ftp/arxiv/papers/1703/1703.01443.pdf).
 
 * Set the path of the directory of SO jsons to `Config.Util/SOOrigin`.
 
