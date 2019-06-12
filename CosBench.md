@@ -20,10 +20,10 @@ It is in Json format. Each code snippet corresponds to：
 [   
     {
         "methbody" : "xxx",
-        "apiseq" : "xxx",
-        "tokens" : "xxx",
+        "apiseq"   : "xxx",
+        "tokens"   : "xxx",
         "methname" : "xxx",
-        "id" : "xxx"
+        "id"       : "xxx"
     },
     ...
 ]
@@ -37,12 +37,16 @@ The QAset could be downloaded from [google drive](https://drive.google.com/file/
 This Json file contains 52 queries and corresponding answers.
 Each QA item corresponds to：
 
-```javascript
-{
-  "id"        :"",
-  "query"     :"",
-  "answerList":[]
-}
+
+```
+[ 
+    {
+        "id"        :"xxx",
+        "query"     :"xxx",
+        "answerList":["xxx","xxx"...]
+    },
+    ...
+]
 ```
 
 where "id" is the query ID, "query" is the query content, "answerList" is a array which contains the id of snippet answer.
