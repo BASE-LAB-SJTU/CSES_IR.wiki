@@ -1,3 +1,4 @@
+Deprecated, [new page](https://github.com/BASE-LAB-SJTU/CosBench).
 
 Cosbench = Codebase + QAset + Metrics
 
