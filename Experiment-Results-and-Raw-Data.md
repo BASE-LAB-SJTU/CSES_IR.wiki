@@ -1,4 +1,4 @@
-Current experimental results, and experimental raw data.
+Current experimental results, and raw data.
 
 ## Experimental Results
 |method|P@3|MAP@3|MRR@3|P@20|MAP@20|MRR@20|
