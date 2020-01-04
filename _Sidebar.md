@@ -1,5 +1,3 @@
-# Dataset
-* [CosBench](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench)
 # Method
 * [Base Lucene](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/Base-Lucene)
 * [LuSearch](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/LuSearch)
