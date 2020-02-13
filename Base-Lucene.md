@@ -6,12 +6,12 @@ Relevant codes consist of :
  * `test/java/CS/index/baseIndex` 
  * `test/java/CS/search/baseSearch`
 
-About how base lucene engine works, view [this](http://www.lucenetutorial.com/basic-concepts.html)
+About how base lucene engine works, view [this](http://www.lucenetutorial.com/basic-concepts.html).
 
 # Usage
 
 ## Data Preparation
-* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
+* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench/wiki).
 * Set the path of the codebase of CosBench to `Config.Util/codebaseOrigin`.
 
 ## Index
