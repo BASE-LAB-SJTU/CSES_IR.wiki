@@ -21,7 +21,7 @@ Relevant codes consist of :
 # Usage
 
 ## Data Preparation
-* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
+* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench/wiki).
 * Set the path of the codebase of CosBench to `Config.Util/codebaseOrigin`.
 * Download library doc dataset. We use API information obtained from the [Java 8’s document](https://docs.oracle.com/javase/8/docs/api/). [This](https://drive.google.com/file/d/18FrNWhRlz3vZMNFyJseK4qBD2AGEm9zt/view?usp=sharing) is the processed dataset we used. And if you want to use another library, you should convert the doc data into Json format like:
     ```
