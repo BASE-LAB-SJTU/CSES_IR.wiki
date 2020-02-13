@@ -17,7 +17,7 @@ Relevant codes consist of :
 # Usage
 
 ## Data Preparation
-* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
+* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench/wiki).
 * Set the path of the codebase of CosBench to `Config.Util/codebaseOrigin`.
 * Download Wordnet. [This](https://drive.google.com/file/d/1s1Whrh5tTEGYdpG7W84r6ooNcDx8wd-l/view?usp=sharing) is the Wordnet we used. [This](https://wordnet.princeton.edu/) is the website of Wordnet.
 * Set the path of the Wordnet to `Config.Util/wordnetPath`.
