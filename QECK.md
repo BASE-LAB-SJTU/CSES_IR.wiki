@@ -20,7 +20,7 @@ Relevant codes consist of :
 # Usage
 
 ## Data Preparation
-* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench).
+* Download [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench/wiki).
 * Set the path of the codebase of CosBench to `Config.Util/codebaseOrigin`.
 * Download [QA posts from Stackoverflow](https://archive.org/download/stackexchange/stackoverflow.com-Posts.7z).
 and keep only java tag posts. Then convert the data into Json format:
