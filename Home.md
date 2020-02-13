@@ -24,7 +24,9 @@ Methods include:
 
  - `test/java/CS/index/`: This module contains implementations of index process.
 
- - `test/java/CS/search/`: This module contains implementations of search process.
+ - `test/java/CS/search/`: This module contains implementations of search and evaluation process.
+
+ - `test/java/CS/Evaluate`: This module contains implementations of evaluation only process.
 
 # Usage
 
@@ -38,3 +40,8 @@ Edit hyper-parameters and settings in [`java/CS/Util/ConfigUtil.java`](https://g
 All searching and evaluating process is presented in a programmatic approach. 
 
 Edit corresponding files in `test/java/CS/index` and `test/java/CS/search`.
+
+## Evaluation Only
+For the convenience of Evaluation, we provide the Top-20 search answers given by the 6 code search methods in the `test/resources/searchResult` folder. You can obtain the Evaluation results in `test/resources/evaluateResult` folder by modifying the` test/java/CS/Evaluate/EvaluateResult` file.
+
+It should be noted that due to various factors (for example, different versions of the library used and the external data set), the Top-20 search answers obtained by the search method may be different. We only provide Top-20 search answers used in our experiments.
