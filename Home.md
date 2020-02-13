@@ -31,7 +31,7 @@ Methods include:
 # Usage
 
 ## Data Preparation
-To build corresponding indexes and run searching process, the [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/CosBench) should be downloaded.
+To build corresponding indexes and run searching process, the [Cosbench dataset](https://github.com/BASE-LAB-SJTU/CosBench/wiki) should be downloaded.
 
 ## Configuration
 Edit hyper-parameters and settings in [`java/CS/Util/ConfigUtil.java`](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/main/java/CS/Util/ConfigUtil.java)
